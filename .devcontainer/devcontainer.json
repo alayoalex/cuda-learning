@@ -1,0 +1,10 @@
+{
+    "name": "C + CUDA",
+    "build": { "dockerfile": "Dockerfile" },
+    "runArgs": ["--gpus", "all", "--cap-add=SYS_PTRACE", "--security-opt", "seccomp=unconfined"],
+    "mounts": ["source=building-foundations-history,target=/commandhistory,type=volume"],
+    "containerEnv": { "HISTFILE": "/commandhistory/.bash_history" },
+    "customizations": {
+        "vscode": { "extensions": ["ms-vscode.cpptools", "nvidia.nsight-vscode-edition"] }
+    }
+}
