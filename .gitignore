@@ -1,0 +1,162 @@
+# ===== Objetos y compilados (C / C++ / CUDA) =====
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.elf
+*.gch
+*.pch
+
+# Bibliotecas
+*.a
+*.lib
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Ejecutables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Módulos y precompilados de C++
+*.mod
+*.smod
+*.ifc
+*.pcm
+
+# ===== CUDA =====
+*.cubin
+*.fatbin
+*.ptx
+*.fatbin.c
+*.cudafe1.*
+*.module_id
+*.ii
+*.i
+*.ltoir
+*.sm_*.cubin
+*.reg.c
+*.stub.c
+*_dlink.*
+*.hash
+*.nvvp
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+
+# ===== Build systems =====
+# CMake
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+Testing/
+_deps/
+
+# Make / Autotools
+Makefile.in
+config.status
+config.log
+config.h
+configure
+autom4te.cache/
+.deps/
+.libs/
+libtool
+stamp-h1
+aclocal.m4
+
+# Meson / Ninja / Bazel
+builddir/
+.ninja_deps
+.ninja_log
+build.ninja
+bazel-*
+
+# Gestores de paquetes
+vcpkg_installed/
+conan/
+conanbuildinfo.*
+conaninfo.txt
+.conan/
+
+# ===== Depuración, perfilado y cobertura =====
+core
+core.*
+vgcore.*
+*.dSYM/
+*.pdb
+*.ilk
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+callgrind.out.*
+perf.data*
+gmon.out
+*.log
+
+# ===== Cachés de herramientas y análisis =====
+.cache/
+.clangd/
+.ccls-cache/
+.cquery_cached_index/
+.tags
+tags
+cscope.*
+compile_flags.txt
+
+# ===== IDEs y editores =====
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+cmake-build-*/
+*.suo
+*.user
+*.sln.docstates
+*.vcxproj.user
+.vs/
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.cbp
+*.layout
+*.depend
+*.swp
+*.swo
+*~
+.#*
+\#*#
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Entornos y secretos =====
+.env
+.env.*
+!.env.example
+.venv/
+venv/
